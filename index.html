@@ -5,8 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Final projet</title>
-  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
-  <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="scss/main.css">
 
 </head>
 
@@ -16,13 +15,20 @@
   1-npm init pour installée les packages-json.
   2-installation de bootstrap + .gitignore node_modules.
   3-pour finir installation bootstrap icons
-  4pour fonctionner- link styles bootstrap + script js bootstrap et fin link pour les icones-->
+  4pour fonctionner- link styles bootstrap + script js bootstrap et fin link pour les icones
+  Avant de commencer à coder, peut assurer Sass pour compiler les fichiers de notre maquette dans notre projet
+  sass extention (live sass compiler)
+  main.scss pour styler notre projet- fichier main importera ce fichier custom, qui lui importe Bootstrap (
+  @import 'custom';
+  @import url("/node_modules/bootstrap-icons/font/bootstrap-icons.css");). et _custom.scss pour les styles personnalisés
+  pour fonctionner appler une link(@import url("/node_modules/bootstrap-icons/font/bootstrap-icons.css");)-->
 
   <header>Le menu site Quai Antique <i class="bi bi-airplane"></i></header>
   <main id="main-page">Le menu principal</main>
   <footer> le footer de mon site</footer>
   <script type="module" src="Router/router.js"></script>
   <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+
 </body>
 
 </html>
