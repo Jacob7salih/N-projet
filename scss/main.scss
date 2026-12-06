@@ -18,3 +18,33 @@ footer.footer {
   width: 100%;
 
 }
+
+.hero-sence {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../images/FondHeroScene.jpg");
+    background-size: cover;
+    filter: brightness(0.3);
+  }
+
+  * {
+    position: relative;
+  }
+
+  .hero-sence-content {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+  }
+
+}
