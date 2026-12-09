@@ -12,6 +12,7 @@ main {
 }
 
 footer.footer {
+  font-size: 0.8rem;
   padding: 15px;
   position: absolute;
   bottom: 0;
@@ -20,6 +21,7 @@ footer.footer {
 }
 
 .hero-sence {
+  margin-bottom: 15px;
   position: relative;
 
   &::before {
@@ -51,4 +53,35 @@ footer.footer {
 
 .text-justify {
   text-justify: justify;
+}
+
+.image-card {
+  position: relative;
+
+  &:hover {
+    .titre-image {
+      opacity: 1;
+    }
+
+    img {
+      filter: brightness(0.3);
+    }
+  }
+
+  imag {
+    transition: filter 0.3s;
+  }
+
+  .titre-image {
+    position: absolute;
+    opacity: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s;
+  }
+}
+
+.form-label {
+  color: $primary;
 }
