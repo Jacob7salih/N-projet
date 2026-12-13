@@ -8,7 +8,9 @@ export const allRoutes = [
   new Route("/signup", "Inscription", "/pages/auth/signup.html"),
   new Route("/account", "Mon compte", "/pages/auth/account.html"),
   new Route("/editPassword", "Changement mot de passe", "/pages/auth/editPassword.html"),
-  new Route("/allresa", "Les réservation", "/pages/réservations/allresa.html"),
+  new Route("/allresa", "Vos réservations", "/pages/réservations/allresa.html"),
+  new Route("/reserver", "Réserver", "/pages/réservations/reserver.html"),
+
 
 
 ];
