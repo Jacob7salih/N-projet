@@ -10,9 +10,6 @@ export const allRoutes = [
   new Route("/editPassword", "Changement mot de passe", "/pages/auth/editPassword.html"),
   new Route("/allresa", "Vos réservations", "/pages/réservations/allresa.html"),
   new Route("/reserver", "Réserver", "/pages/réservations/reserver.html"),
-
-
-
 ];
 
 //Le titre s'affiche comme ceci : Route.titre - websitename
