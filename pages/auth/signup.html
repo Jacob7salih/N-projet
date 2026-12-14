@@ -1,35 +1,54 @@
-<div class="hero-sence text-center text-white">
-  <div class="hero-sence-content">
+<div class="hero-scene text-center text-white">
+  <div class="hero-scene-content">
     <h1>Inscription</h1>
   </div>
 </div>
-<form>
-  <div class="container">
+<div class="container">
+  <form>
     <div class="mb-3">
-      <label for="NomInput" class="form-label"> Nom</label>
-      <input type="text" class="form-control" id="NomInput" placeholder="Jhon">
+      <label for="NomInput" class="form-label">Nom</label>
+      <input type="text" class="form-control" id="NomInput" placeholder="Votre nom" name="Nom">
+      <div class="invalid-feedback">
+        Le nom est requis.
+      </div>
     </div>
     <div class="mb-3">
-      <label for="PrennomeInput" class="form-label">Prénom</label>
-      <input type="email" class="form-control" id="EmailInput" placeholder="test">
+      <label for="PrenomInput" class="form-label">Prénom</label>
+      <input type="text" class="form-control" id="PrenomInput" placeholder="Votre prénom" name="Prenom">
+      <div class="invalid-feedback">
+        Le prenom est requis.
+      </div>
     </div>
     <div class="mb-3">
       <label for="EmailInput" class="form-label">Email</label>
-      <input type="email" class="form-control" id="EmailInput" placeholder="test@email.com">
+      <input type="email" class="form-control" id="EmailInput" placeholder="test@mail.fr" name="Email">
+      <div class="invalid-feedback">
+        Le mail n'est pas au bon format.
+      </div>
     </div>
     <div class="mb-3">
       <label for="PasswordInput" class="form-label">Mot de passe</label>
-      <input type="password" class="form-control" id="PasswordInput">
+      <input type="password" class="form-control" id="PasswordInput" name="Password">
+      <div class="invalid-feedback">
+        Le mot de passe n'est pas assez rebus: Au mions 8 caractèurs, comprenons au maois de 1 lettre majuscul, 1
+        munscul, 1 chiffre et 1 caractèur especiale.
+      </div>
+      <div class="valid-feedback">
+        Le mot de passe est rebuse.
+      </div>
     </div>
     <div class="mb-3">
-      <label for="ValidetPasswordInput" class="form-label">Conformez votre mot de passe</label>
-      <input type="password" class="form-control" id="ValidetPasswordInput">
+      <label for="ValidatePasswordInput" class="form-label">Confirmez votre mot de passe</label>
+      <input type="password" class="form-control" id="ValidatePasswordInput" name="PasswordConfirm">
+      <div class="invalid-feedback">
+        Le confirmation n'est identique au mot de passe.
+      </div>
     </div>
-    <div class="text-center pb-3">
-      <button type="submit" class="btn btn-primary">Mon compte</button>
+    <div class="text-center">
+      <button type="submit" class="btn btn-primary" id="BtnValidation" disabled>Inscription</button>
     </div>
+  </form>
+  <div class="text-center pt-3">
+    <a href="/signin">Vous avez déjà un compte ? Connectez-vous ici !</a>
   </div>
-  <div class="text-center">
-    <a href="/signin">Si vous avez deja une compte connectez vous ici ! </a>
-  </div>
-</form>
+</div>
